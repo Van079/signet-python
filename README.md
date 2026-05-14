@@ -1,7 +1,7 @@
 #arquitetura:
 Bitcoin Core
    ↓ RPC
-PHP Dashboard
+Python Dashboard
    ↓
 Python Listener (ZMQ)
 
