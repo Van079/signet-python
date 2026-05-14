@@ -1,0 +1,69 @@
+body {
+
+    margin: 0;
+
+    background: #0b0f17;
+
+    color: white;
+
+    font-family: Arial, sans-serif;
+}
+
+.container {
+
+    display: flex;
+
+    min-height: 100vh;
+}
+
+.sidebar {
+
+    width: 220px;
+
+    background: #111827;
+
+    padding: 30px;
+}
+
+.sidebar h1 {
+
+    color: orange;
+}
+
+main {
+
+    flex: 1;
+
+    padding: 30px;
+}
+
+.grid {
+
+    display: grid;
+
+    grid-template-columns:
+    repeat(auto-fit, minmax(300px, 1fr));
+
+    gap: 20px;
+}
+
+.card {
+
+    background: #111827;
+
+    border-radius: 20px;
+
+    padding: 20px;
+
+    border: 1px solid #222;
+}
+
+.card h3 {
+
+    color: orange;
+}
+
+small {
+
+    word-break: break-all;
+}

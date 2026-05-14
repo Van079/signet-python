@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Bitcoin Monitor</title>
+
+<style>
+
+body{
+    background:#111;
+    color:white;
+    font-family:Arial;
+    padding:20px;
+}
+
+.card{
+    background:#222;
+    padding:20px;
+    border-radius:10px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>Bitcoin Signet Monitor</h1>
+
+<div class="card">
+
+<pre id="output">
+Carregando...
+</pre>
+
+</div>
+
+<script>
+
+async function carregar(){
+
+    try{
+
+        const response =
+        await fetch('/api/blockchain');
+
+        const data =
+        await response.json();
+
+        document.getElementById(
+            'output'
+        ).innerText =
+        JSON.stringify(
+            data,
+            null,
+            2
+        );
+
+    }catch(erro){
+
+        document.getElementById(
+            'output'
+        ).innerText =
+        erro;
+    }
+}
+
+carregar();
+
+setInterval(
+    carregar,
+    5000
+);
+
+</script>
+
+</body>
+</html>
